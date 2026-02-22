@@ -28,6 +28,11 @@ const Navbar = () => {
          <Link to="/mobiles"><li>Mobile</li></Link>
           <li>Tv</li>
           <li>Computer</li>
+          <li>Laptop</li>
+          <li>Washing Machine</li>
+          <li>Air Conditioner</li>
+          <li>Kitchen Appliances</li>
+          <li>Home Appliances</li>
         </ul>
           
         
